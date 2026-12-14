@@ -1,16 +1,18 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<script type="text/javascript">
-			function jump() {
-				if ((navigator.browserlanguage && navigator.browserlanguage.indexOf('zh') != -1) || (navigator.language &&
-						navigator.language.indexOf('zh') != -1)) {
-					window.location.href = 'zh-cn/'
-				} else {
-					window.location.href = 'en/'
-				}
-			}
-		</script>
-	</head>
-	<body onload="jump()"></body>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#05070a">
+	<title>Aris Launcher</title>
+	<link rel="icon" href="favicon.ico">
+	<style>html{background:#05070a}</style>
+	<script>
+		(function () {
+			var lang = navigator.language || navigator.userLanguage || '';
+			location.replace(lang.indexOf('zh') !== -1 ? 'zh-cn/' : 'en/');
+		})();
+	</script>
+</head>
+<body></body>
 </html>
