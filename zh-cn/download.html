@@ -5,7 +5,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<title>下载 - ArisLauncher</title>
-	<meta name="description" content="下载 ArisLauncher 终端桌面：国内版 APK、Google Play、GitHub Releases 及网盘备份。" />
+	<meta name="description" content="下载 ArisLauncher 终端桌面最新版：提供国内版 APK、Google Play 官方渠道、GitHub Releases 与网盘备份，查看最新版本号与更新日志。" />
 	<meta name="keywords" content="Aris,ArisLauncher,终端桌面,Aris终端桌面,终端,桌面,酷安,Google Play,Aris-终端桌面,Aris官网,Aris终端桌面 官网" />
 	<meta name="theme-color" content="#05070a">
 
@@ -270,168 +270,8 @@
 			gap: 20px;
 		}
 
-		.dl-grid-2 {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
-		}
-
 		.dl-grid-3 {
 			grid-template-columns: repeat(3, minmax(0, 1fr));
-		}
-
-		/* 主下载卡片 */
-		.dl-card {
-			position: relative;
-			display: -webkit-box;
-			display: -ms-flexbox;
-			display: flex;
-			-webkit-box-orient: vertical;
-			-webkit-box-direction: normal;
-			-ms-flex-direction: column;
-			flex-direction: column;
-			overflow: hidden;
-			padding: 30px;
-			border: 1px solid rgba(255, 255, 255, .09);
-			border-radius: 22px;
-			background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .022));
-			-webkit-transition: border-color .3s ease, box-shadow .3s ease, -webkit-transform .3s ease;
-			transition: border-color .3s ease, box-shadow .3s ease, transform .3s ease;
-		}
-
-		.dl-card:hover {
-			border-color: rgba(255, 255, 255, .18);
-			box-shadow: 0 24px 60px rgba(0, 0, 0, .5);
-			-webkit-transform: translateY(-4px);
-			transform: translateY(-4px);
-		}
-
-		.dl-card.is-primary {
-			border-color: rgba(76, 175, 80, .45);
-			box-shadow: 0 24px 60px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(123, 221, 147, .18);
-		}
-
-		.dl-card.is-primary::before {
-			content: "";
-			position: absolute;
-			inset: 0 0 auto 0;
-			height: 3px;
-			background: linear-gradient(90deg, #4CAF50, #118DF0);
-		}
-
-		.dl-card.is-primary:hover {
-			border-color: rgba(123, 221, 147, .6);
-			box-shadow: 0 28px 70px rgba(0, 0, 0, .55), 0 0 40px rgba(47, 158, 91, .18);
-		}
-
-		.dl-card-top {
-			display: -webkit-box;
-			display: -ms-flexbox;
-			display: flex;
-			-webkit-box-align: center;
-			-ms-flex-align: center;
-			align-items: center;
-			-webkit-box-pack: justify;
-			-ms-flex-pack: justify;
-			justify-content: space-between;
-			gap: 12px;
-			margin-bottom: 20px;
-		}
-
-		.dl-card-icon {
-			display: -webkit-inline-box;
-			display: -ms-inline-flexbox;
-			display: inline-flex;
-			-webkit-box-align: center;
-			-ms-flex-align: center;
-			align-items: center;
-			-webkit-box-pack: center;
-			-ms-flex-pack: center;
-			justify-content: center;
-			width: 48px;
-			height: 48px;
-			border: 1px solid rgba(76, 175, 80, .32);
-			border-radius: 14px;
-			background: linear-gradient(135deg, rgba(76, 175, 80, .22), rgba(17, 141, 240, .14));
-			color: #7bdd93;
-			font-size: 24px;
-		}
-
-		.dl-card-icon.is-play {
-			border-color: rgba(17, 141, 240, .35);
-			background: linear-gradient(135deg, rgba(17, 141, 240, .22), rgba(76, 175, 80, .12));
-			color: #6cc0ff;
-		}
-
-		.dl-card-icon i {
-			width: 24px;
-			height: 24px;
-		}
-
-		.dl-tag {
-			display: inline-block;
-			padding: 4px 12px;
-			border: 1px solid rgba(76, 175, 80, .38);
-			border-radius: 999px;
-			background: rgba(76, 175, 80, .12);
-			font-size: 12px;
-			font-weight: 600;
-			letter-spacing: .04em;
-			color: #7bdd93;
-		}
-
-		.dl-card h3 {
-			margin: 0 0 10px;
-			font-size: 21px;
-			font-weight: 600;
-			color: #f4f7fa;
-		}
-
-		.dl-card > p {
-			margin: 0 0 18px;
-			font-size: 14.5px;
-			line-height: 1.8;
-			color: #93a1ad;
-		}
-
-		.dl-points {
-			margin: 0 0 26px;
-			padding: 0;
-			list-style: none;
-			font-size: 13.5px;
-			line-height: 1.7;
-			color: #8b98a5;
-		}
-
-		.dl-points li {
-			position: relative;
-			padding-left: 20px;
-		}
-
-		.dl-points li + li {
-			margin-top: 8px;
-		}
-
-		.dl-points li::before {
-			content: "";
-			position: absolute;
-			left: 2px;
-			top: .58em;
-			width: 6px;
-			height: 6px;
-			border-radius: 50%;
-			background: #4CAF50;
-			box-shadow: 0 0 10px rgba(76, 175, 80, .65);
-		}
-
-		.dl-card .btn {
-			margin: auto 0 0;
-		}
-
-		.btn-block {
-			display: -webkit-box;
-			display: -ms-flexbox;
-			display: flex;
-			width: 100%;
-			margin: 0;
 		}
 
 		/* 渠道列表 */
@@ -740,14 +580,9 @@
 				font-size: 15.5px;
 			}
 
-			.dl-grid-2,
 			.dl-grid-3,
 			.dl-notes {
 				grid-template-columns: minmax(0, 1fr);
-			}
-
-			.dl-card {
-				padding: 24px 22px;
 			}
 
 			.dl-section {
@@ -807,48 +642,6 @@
 			<div class="dl-cta">
 				<a href="https://url.bili.work/aris" class="btn btn-primary btn-lg btn-android" target="_blank" rel="noopener" id="dl-link-hero"><i class="icon-android"></i> 立即下载 APK</a>
 				<a href="https://mods.ren/arisen" class="btn btn-outline btn-lg btn-play" target="_blank" rel="noopener"><i class="fa-google-play"></i> Google Play</a>
-			</div>
-		</div>
-	</section>
-
-	<!-- 主要下载方式 -->
-	<section class="dl-section">
-		<div class="container">
-			<div class="dl-section-head">
-				<h2>选择适合你的下载方式</h2>
-				<p>国内版与 Google Play 版数据不互通，请按需选择并长期使用同一渠道。</p>
-			</div>
-
-			<div class="dl-grid dl-grid-2">
-				<article class="dl-card is-primary">
-					<div class="dl-card-top">
-						<span class="dl-card-icon"><i class="icon-android"></i></span>
-						<span class="dl-tag">推荐 · 国内版</span>
-					</div>
-					<h3>国内版 APK</h3>
-					<p>官方安装包，适合国内网络环境，下载后直接安装即可使用。</p>
-					<ul class="dl-points">
-						<li>最新版本 <span id="dl-card-version">v7.1.2</span></li>
-						<li>与 Google Play 版数据不互通</li>
-						<li>首次使用建议先阅读帮助文档</li>
-					</ul>
-					<a href="https://url.bili.work/aris" class="btn btn-primary btn-lg btn-block" target="_blank" rel="noopener" id="dl-link-card"><i class="icon-android"></i> 下载国内版 APK</a>
-				</article>
-
-				<article class="dl-card">
-					<div class="dl-card-top">
-						<span class="dl-card-icon is-play"><i class="fa-google-play"></i></span>
-						<span class="dl-tag" style="border-color: rgba(17, 141, 240, .38); background: rgba(17, 141, 240, .12); color: #6cc0ff;">Google Play</span>
-					</div>
-					<h3>Google Play 版</h3>
-					<p>通过 Google Play 获取，适合海外用户，可随商店自动更新。</p>
-					<ul class="dl-points">
-						<li>由 Google Play 托管与分发</li>
-						<li>与国内版数据不互通</li>
-						<li>需要设备已安装 Google Play 服务</li>
-					</ul>
-					<a href="https://mods.ren/arisen" class="btn btn-outline btn-lg btn-block" target="_blank" rel="noopener"><i class="fa-google-play"></i> 前往 Google Play</a>
-				</article>
 			</div>
 		</div>
 	</section>
@@ -1018,7 +811,6 @@
 			if (data.versionName) {
 				var versionText = 'v' + data.versionName;
 				document.getElementById('dl-version').textContent = '最新版本 ' + versionText;
-				document.getElementById('dl-card-version').textContent = versionText;
 				metaEl.textContent = '当前版本 ' + versionText;
 			}
 			var date = data.releaseDate || data.publishDate || data.publishedAt || data.updatedAt;
@@ -1029,7 +821,6 @@
 			}
 			if (data.downloadUrl) {
 				document.getElementById('dl-link-hero').href = data.downloadUrl;
-				document.getElementById('dl-link-card').href = data.downloadUrl;
 			}
 			if (data.releaseNotes) {
 				renderNotes(data.releaseNotes);
